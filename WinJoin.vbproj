@@ -1,0 +1,28 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net11.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <RootNamespace>WinJoin</RootNamespace>
+    <AssemblyName>WinJoin</AssemblyName>
+    <Product>WinJoin</Product>
+    <AssemblyTitle>WinJoin</AssemblyTitle>
+    <Version>2.0.1</Version>
+    <Description>Moves, minimizes and raises selected windows together.</Description>
+    <Copyright>Copyright (c) 2026 mkocyigit</Copyright>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <OptionStrict>On</OptionStrict>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon>Assets\WinJoin.ico</ApplicationIcon>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Import Include="System.Windows" />
+    <Import Include="System.Windows.Controls" />
+    <Import Include="System.Windows.Input" />
+    <Import Include="System.Windows.Media" />
+    <Resource Include="Assets\WinJoin.ico" />
+  </ItemGroup>
+
+</Project>

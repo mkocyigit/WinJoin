@@ -1,0 +1,12 @@
+bin/
+obj/
+publish/
+.vs/
+.vscode/
+.idea/
+.claude/
+*.user
+*.suo
+*.binlog
+*.log
+Thumbs.db
