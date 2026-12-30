@@ -6,6 +6,8 @@ WinJoin links the windows you choose on Windows: move one and the others follow,
 
 The user interface is currently in Turkish only.
 
+<img src="docs/screenshot.png" width="480" alt="WinJoin main window: two linked windows on the desktop map, and the list of open windows">
+
 ## Features
 
 - Link two or more windows, with several groups at the same time

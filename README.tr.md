@@ -4,6 +4,8 @@
 
 WinJoin, Windows'ta seçtiğiniz pencereleri birleştirir: birini taşıdığınızda diğerleri de aralarındaki mesafeyi koruyarak gelir.
 
+<img src="docs/screenshot.png" width="480" alt="WinJoin ana penceresi: masaüstü haritasında birleşik iki pencere ve açık pencere listesi">
+
 ## Özellikler
 
 - İki veya daha fazla pencereyi birleştirme; aynı anda birden çok grup
